@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #08060f;
+  color: #ede9f7;
+}
+
+::selection {
+  background: rgba(168, 85, 247, 0.35);
+  color: #fff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #08060f;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b2a5c;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a855f7;
+}
+
+.text-glow-purple {
+  text-shadow: 0 0 15px rgba(168, 85, 247, 0.6), 0 0 40px rgba(124, 58, 237, 0.35);
+}
+.text-glow-pink {
+  text-shadow: 0 0 15px rgba(236, 72, 153, 0.55);
+}
+.text-glow-cyan {
+  text-shadow: 0 0 12px rgba(34, 211, 238, 0.55);
+}
+
+.bg-noise {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+}
+
+/* Leaflet dark theme overrides */
+.leaflet-container {
+  background: #0d0a1a !important;
+  font-family: var(--font-body);
+}
+.leaflet-popup-content-wrapper {
+  background: #150f26;
+  color: #ede9f7;
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  border-radius: 10px;
+}
+.leaflet-popup-tip {
+  background: #150f26;
+}
+.leaflet-bar a {
+  background: #150f26 !important;
+  color: #ede9f7 !important;
+  border-bottom: 1px solid rgba(168, 85, 247, 0.2) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
